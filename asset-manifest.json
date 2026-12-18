@@ -1,5 +1,5 @@
 {
-  "sourceSha256": "570c23c24951078dc71322dc3ea7f300c43930f5192aa1de7bb4f908d4a7b5b1",
+  "sourceSha256": "d7f22cd3211502e9270680a6761c23a715ac238d8a09b130a9f144ec3aafb273",
   "files": [
     {
       "path": "audio/a-00db265c0545ba43685b.mp3",
@@ -3901,6 +3901,790 @@
       "mime": "image/webp"
     },
     {
+      "path": "images/teacher-computer-01.webp",
+      "bytes": 782036,
+      "sha256": "6e2727ba6f13f44de8f4ded54b9816e8809a2d0d2bb9c7f38bd8ba5a4d568b7e",
+      "sourceId": "teacher-computer-01",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-computer-02.webp",
+      "bytes": 803786,
+      "sha256": "2701e897d95dde10e18d2fd6c53d0933d4a306f0456d1f5a9fc7f9fb99f5fe14",
+      "sourceId": "teacher-computer-02",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-computer-03.webp",
+      "bytes": 865402,
+      "sha256": "160eb599a744a2feb6d973f0535ca2e037593aa4424facf84993596df744ac13",
+      "sourceId": "teacher-computer-03",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-computer-04.webp",
+      "bytes": 815894,
+      "sha256": "a14a632ee614a4a2c3d48dd3b9047d7d09277c91d8efd58c18f984c74e977cc5",
+      "sourceId": "teacher-computer-04",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-computer-05.webp",
+      "bytes": 756592,
+      "sha256": "1af77ff3f9cdb24aae34aae9a721b7eb60a83d1aba2721be7489ebc2ef48078d",
+      "sourceId": "teacher-computer-05",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-computer-06.webp",
+      "bytes": 750210,
+      "sha256": "543f511b964dff4e29c4baa4002a94e6a9ace635af36986877ae31fcba8e9014",
+      "sourceId": "teacher-computer-06",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-computer-07.webp",
+      "bytes": 756810,
+      "sha256": "b03e6710e0bd9713edc945623d8f896c28d9bd8461f6006aed1aa9b9843da984",
+      "sourceId": "teacher-computer-07",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-computer-08.webp",
+      "bytes": 777812,
+      "sha256": "2c2da536a4b286a43c168d93fc26f33bfb616ba6ff64e66845aaa2c48880ff99",
+      "sourceId": "teacher-computer-08",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-computer-09.webp",
+      "bytes": 741716,
+      "sha256": "a4f84eedb439fe3ba442bd2e604d0c01eeed4f91965677445c1e90d2e271fb90",
+      "sourceId": "teacher-computer-09",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-computer-10.webp",
+      "bytes": 876804,
+      "sha256": "3b9cd975c1ca001ff620213b2b20f21056655652def3db25d10c722a4ad4fcac",
+      "sourceId": "teacher-computer-10",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-etiquette-01.webp",
+      "bytes": 1150972,
+      "sha256": "8a678469e5298a6c9596f10e9eb7f2cfcfee13867e373d668c3e755bd11a68fe",
+      "sourceId": "teacher-etiquette-01",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-etiquette-02.webp",
+      "bytes": 909178,
+      "sha256": "c63ffee31d19223dfb3264e5ce7e196c131358636f0dd1b938147651ca77e5a2",
+      "sourceId": "teacher-etiquette-02",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-etiquette-03.webp",
+      "bytes": 861586,
+      "sha256": "26e83bbb2140e5eb4ede6935d4f9798f1ddefb7c112d9fdbb63ff315f6c21623",
+      "sourceId": "teacher-etiquette-03",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-etiquette-04.webp",
+      "bytes": 962930,
+      "sha256": "9e70220e388000fd82d8f6b7860ea42cc7bae9ee3baf93847e08db396776132d",
+      "sourceId": "teacher-etiquette-04",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-etiquette-05.webp",
+      "bytes": 903364,
+      "sha256": "3b6a3d4e62cc76a818d3fa8c69b8a7a1b418ab306cfc3d6dca41d5d015f6aa74",
+      "sourceId": "teacher-etiquette-05",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-etiquette-06.webp",
+      "bytes": 927442,
+      "sha256": "66af39c91760a5fe06fe9420893f94f6e5ec1cc594238a142e9127e9065027a9",
+      "sourceId": "teacher-etiquette-06",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-etiquette-07.webp",
+      "bytes": 922358,
+      "sha256": "d147dbd200f131c3a2e383c6b93bc2ad9e7da8413d3fec9cdf7b081016249b14",
+      "sourceId": "teacher-etiquette-07",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-etiquette-08.webp",
+      "bytes": 933256,
+      "sha256": "c3485711c0bd25c0232f90f8a5c9376c029675a1287afd2049346865546b6330",
+      "sourceId": "teacher-etiquette-08",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-etiquette-09.webp",
+      "bytes": 911264,
+      "sha256": "a90cd2487db60b732b65b8a7f952013bb4a40812996a0032fa8f72ef7b822e6e",
+      "sourceId": "teacher-etiquette-09",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-etiquette-10.webp",
+      "bytes": 970336,
+      "sha256": "f5a842b885b09f19fc7d1a36cbe36cee96e06aaeab2893845d12143a921d6032",
+      "sourceId": "teacher-etiquette-10",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-etiquette-11.webp",
+      "bytes": 944464,
+      "sha256": "836029ee2450610ee16829897921503f21155ecf83b8ee5164325f38137cca9c",
+      "sourceId": "teacher-etiquette-11",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-etiquette-12.webp",
+      "bytes": 961102,
+      "sha256": "d01dffddb300e3d3227b590728c337c453b432deb17efbb3e443804ba578ebad",
+      "sourceId": "teacher-etiquette-12",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-health-01.webp",
+      "bytes": 616894,
+      "sha256": "3fc4b90f9486d6b2952168660b52090bb6f335f8fe6ab2b34b3d504a2638a331",
+      "sourceId": "teacher-health-01",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-health-02.webp",
+      "bytes": 634912,
+      "sha256": "3b8b1316dc3e4bb882cc893e5a5b227335bd7720a72102a2f74df2d5636d171f",
+      "sourceId": "teacher-health-02",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-health-03.webp",
+      "bytes": 787604,
+      "sha256": "6656c55000e220bab8df592e7ab598ba693066bc3c40762f81a03cd468b69c29",
+      "sourceId": "teacher-health-03",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-health-04.webp",
+      "bytes": 709962,
+      "sha256": "9f8b5fbc573af4d62c583ad50306f3ad180cf7febc53f09da15481d9daba8cda",
+      "sourceId": "teacher-health-04",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-health-05.webp",
+      "bytes": 713730,
+      "sha256": "4119e7795557a94865213c0c05bbba6e4e1d59684f5d12b26c7ce24ab4be2998",
+      "sourceId": "teacher-health-05",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-health-06.webp",
+      "bytes": 694510,
+      "sha256": "56b42ffb7b51bf9098f7046ee4b5891e37a9030a84102f1c14fd8e24c5743fdf",
+      "sourceId": "teacher-health-06",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-health-07.webp",
+      "bytes": 749242,
+      "sha256": "648a5586fd0b21ddbda0d9ce77cd97e64926834b4a2de5d86ddee5e58d5d70ac",
+      "sourceId": "teacher-health-07",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-health-08.webp",
+      "bytes": 825832,
+      "sha256": "0b59859642c19ce413087814f870c0dac4c5479766bf5bf0d6ad8687fdfd363d",
+      "sourceId": "teacher-health-08",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-health-09.webp",
+      "bytes": 707758,
+      "sha256": "457ffff0289c2208b7ebfbb31b330fd4d371ed604388dd09f8b8abf7bd5fa8d2",
+      "sourceId": "teacher-health-09",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-health-10.webp",
+      "bytes": 793420,
+      "sha256": "850a51974bb29877f6da536c9f449c82490fef58f039598225374c58a59f3b2c",
+      "sourceId": "teacher-health-10",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-hospitality-01.webp",
+      "bytes": 1002756,
+      "sha256": "feaa173ff862ef998a03f65e1ae1229bbe2ceb1b5b24e5f544f8dc7c54954434",
+      "sourceId": "teacher-hospitality-01",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-hospitality-02.webp",
+      "bytes": 802450,
+      "sha256": "1c91e681824488a04f093ef588c2f233cf236e1d0cf3d115465266b0b14e0c7a",
+      "sourceId": "teacher-hospitality-02",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-hospitality-03.webp",
+      "bytes": 753688,
+      "sha256": "a4f889d61475c7181d2e446d66198dddbb0414f6ba3f761a826c7f86e467d70d",
+      "sourceId": "teacher-hospitality-03",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-hospitality-04.webp",
+      "bytes": 813062,
+      "sha256": "bd82385537bf2781f217fe9847601d5f250ef683212e2ff76eed5a5ce41083b0",
+      "sourceId": "teacher-hospitality-04",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-hospitality-05.webp",
+      "bytes": 909332,
+      "sha256": "5c91327a17679ebd06e6459862b7e4f073ddf0cc4cc01ae4ee7f7a216560e254",
+      "sourceId": "teacher-hospitality-05",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-hospitality-06.webp",
+      "bytes": 984092,
+      "sha256": "30b2a4e70a63170bfd6e860bbeb45d4a260c818558e081343683325a61268f75",
+      "sourceId": "teacher-hospitality-06",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-hospitality-07.webp",
+      "bytes": 833888,
+      "sha256": "bd4eb84bec3e64cc0bf9276dbea09aedda5389f30a094d549a6d2035743b33e0",
+      "sourceId": "teacher-hospitality-07",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-hospitality-08.webp",
+      "bytes": 858066,
+      "sha256": "00c53a4b8b5b8024d7d16af227d41123a449e97169d3cdc099632e1418b5b6c3",
+      "sourceId": "teacher-hospitality-08",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-hospitality-09.webp",
+      "bytes": 735446,
+      "sha256": "44004585009543f2a44eb12f268d97133f7574a46901f1aed9dbaa1750a711b4",
+      "sourceId": "teacher-hospitality-09",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-hospitality-10.webp",
+      "bytes": 827804,
+      "sha256": "0694f22c10948a825c0440ede3617d3a4d1d5aac4a15c01e60ea2829d2fdb9ab",
+      "sourceId": "teacher-hospitality-10",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-hospitality-11.webp",
+      "bytes": 704632,
+      "sha256": "5b99979bd15d35b5cd06b213810446e54731d310d8e2297763881900d4628cba",
+      "sourceId": "teacher-hospitality-11",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-hospitality-12.webp",
+      "bytes": 802136,
+      "sha256": "df4cbb8021c07ee7fc586f3c576764d4a3e43c2f24c5fbab811855098ac7607d",
+      "sourceId": "teacher-hospitality-12",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-kazakhstan-01.webp",
+      "bytes": 783776,
+      "sha256": "333eabce9517f4e9766a4403e0401828e28f4cd844b292a2c0db8e8da16aafd1",
+      "sourceId": "teacher-kazakhstan-01",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-kazakhstan-02.webp",
+      "bytes": 765124,
+      "sha256": "b5b419ce0936f1e10a86d69ebee4cfdcd87bf4bf0292a4657b129230a9efc45a",
+      "sourceId": "teacher-kazakhstan-02",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-kazakhstan-03.webp",
+      "bytes": 804672,
+      "sha256": "cbf5c3262d47de8650ab8ea4ddf543ed10ae95a62ce7f7cfbb0f377a65030fde",
+      "sourceId": "teacher-kazakhstan-03",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-kazakhstan-04.webp",
+      "bytes": 774898,
+      "sha256": "aa5b4e3b9a02688f5bc10bc5284bcf52426fd7ffd2c3cf63bad80774e5c9b04a",
+      "sourceId": "teacher-kazakhstan-04",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-kazakhstan-05.webp",
+      "bytes": 840266,
+      "sha256": "06b6ba27aecca25c953aeb1c4813e549436bfab50e287114fe198d872dde8fd8",
+      "sourceId": "teacher-kazakhstan-05",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-kazakhstan-06.webp",
+      "bytes": 766416,
+      "sha256": "566b4f9afcf82fba94c3b820c3c94ca6edec8ee263e628936728523c1b567ca3",
+      "sourceId": "teacher-kazakhstan-06",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-kazakhstan-07.webp",
+      "bytes": 849552,
+      "sha256": "287fec82a4828bbfe2987005fb2d4f6f4565693738f8dc1b45806a644804aa1c",
+      "sourceId": "teacher-kazakhstan-07",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-kazakhstan-08.webp",
+      "bytes": 798318,
+      "sha256": "520ee73f9ff7a1a7506f47fcd5f881488fc3da80d1cd88a701a68aaf19d8c1d0",
+      "sourceId": "teacher-kazakhstan-08",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-kazakhstan-09.webp",
+      "bytes": 766540,
+      "sha256": "d349312b25329d46cf9b1392de87056b5e5023be3c290115598095af02486b41",
+      "sourceId": "teacher-kazakhstan-09",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-kazakhstan-10.webp",
+      "bytes": 834406,
+      "sha256": "c15949e1b428d5257dd9d2f5224aee8e7170c4dfe891054417e8b2d6c7174374",
+      "sourceId": "teacher-kazakhstan-10",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-kazakhstan-11.webp",
+      "bytes": 861102,
+      "sha256": "715daa803bbc9f8f1b67f0b893080fe8398e068535e1fb590bd354427dbf0e08",
+      "sourceId": "teacher-kazakhstan-11",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-libraries-01.webp",
+      "bytes": 914048,
+      "sha256": "5c685cbd634f612d2c7afa01b2a695f7d776f1209d9718e50871386e994f1822",
+      "sourceId": "teacher-libraries-01",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-libraries-02.webp",
+      "bytes": 664818,
+      "sha256": "06792b13da8fb6135e6bdf53d522e6eb9d3bcb06fc34c3a178f0a1538c2727d4",
+      "sourceId": "teacher-libraries-02",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-libraries-03.webp",
+      "bytes": 742088,
+      "sha256": "0f24051711083b8d839843abb86e70e8b5cea5716fb5b0115f8414422d824a39",
+      "sourceId": "teacher-libraries-03",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-libraries-04.webp",
+      "bytes": 803782,
+      "sha256": "23c012d21f6b068949797736024b27c5336581ece518bdb1bef697f074f706b0",
+      "sourceId": "teacher-libraries-04",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-libraries-05.webp",
+      "bytes": 881556,
+      "sha256": "8e623539d5b94fc8a5ff63dbf75ee53464b323af273a9fff119e03cc2f9b65d4",
+      "sourceId": "teacher-libraries-05",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-libraries-06.webp",
+      "bytes": 827392,
+      "sha256": "87f3d41400fac069ff64c865ddc2381f251c01f58dfa56c48d23b2922c57eb8b",
+      "sourceId": "teacher-libraries-06",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-libraries-07.webp",
+      "bytes": 735592,
+      "sha256": "d9907f884d233a594145700231ff146f3514844468ed894f2ca248d6346e0cd4",
+      "sourceId": "teacher-libraries-07",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-libraries-08.webp",
+      "bytes": 762838,
+      "sha256": "ff5ff4991508d2e74b9db84bc016220f207ba2ec6a137f83593f7d28b800b70c",
+      "sourceId": "teacher-libraries-08",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-libraries-09.webp",
+      "bytes": 698352,
+      "sha256": "8287225d1d6cffaebea1935c1ff54dba46489bf770e1e0133c92dc33649fb42c",
+      "sourceId": "teacher-libraries-09",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-libraries-10.webp",
+      "bytes": 799350,
+      "sha256": "8c01581d9df718f991b74e63aeabd24cddecbda9acc474c854c53d574d892099",
+      "sourceId": "teacher-libraries-10",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-libraries-11.webp",
+      "bytes": 771018,
+      "sha256": "68a8f869fefd6b6c5a7ae9dbdf16b4e9c6588ed651521b2204bacbff3b189910",
+      "sourceId": "teacher-libraries-11",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-nature-01.webp",
+      "bytes": 1199084,
+      "sha256": "9ec07be7db02f6df854ffcf7de8ab58d9ca0ca11ee2e18701ccd8fe3d2790360",
+      "sourceId": "teacher-nature-01",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-nature-02.webp",
+      "bytes": 829598,
+      "sha256": "107ed700f4f0c9c4ab32d648a6bcbd5b5fd075bef5e26a3b597769069af0392e",
+      "sourceId": "teacher-nature-02",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-nature-03.webp",
+      "bytes": 858866,
+      "sha256": "155a01bb5f9a8688f5c584b0515f01c758f0280e27dbe430a5d9b132e859bc83",
+      "sourceId": "teacher-nature-03",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-nature-04.webp",
+      "bytes": 886450,
+      "sha256": "4e232184504a3b731b4e1566ec67346e2bbda59212b729bdc9d3d56f69dae557",
+      "sourceId": "teacher-nature-04",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-nature-05.webp",
+      "bytes": 810028,
+      "sha256": "99b45328b743788143f0af709e91dc7fb248054fd1d18fd8a6c80e7a75c5f0e1",
+      "sourceId": "teacher-nature-05",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-nature-06.webp",
+      "bytes": 979374,
+      "sha256": "4d6acaa72b54b8170e316586fb3673187f7f02357c39381f302920c284446b64",
+      "sourceId": "teacher-nature-06",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-nature-07.webp",
+      "bytes": 971526,
+      "sha256": "0250ea36154e1e32230505efe959346bf24054497684b75b7a36e052f1bb3422",
+      "sourceId": "teacher-nature-07",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-nature-08.webp",
+      "bytes": 979400,
+      "sha256": "469b9ad6bc46ad0fe303e7f4bac7386c1f2b1818da3086af88c591a0c64d1659",
+      "sourceId": "teacher-nature-08",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-nature-09.webp",
+      "bytes": 903856,
+      "sha256": "63f94f6a0f7fb46b30634ecf77aee941225e0766c01285d3e23f551639a7e56f",
+      "sourceId": "teacher-nature-09",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-nature-10.webp",
+      "bytes": 926072,
+      "sha256": "c038d15c3f8dd09100a0a23807b5720408313de6f663d6409ae63bcf7f6ffdd3",
+      "sourceId": "teacher-nature-10",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-nature-11.webp",
+      "bytes": 1014762,
+      "sha256": "6c097b2f3ec058c6d1d7a1455566822e7abaa9de712231ecf03f7bacb99959d0",
+      "sourceId": "teacher-nature-11",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-nomads-01.webp",
+      "bytes": 1065670,
+      "sha256": "640d02cf41178c72061f6e611f5ff5cfe5eeb8af0f9d214716250a7c891a64f4",
+      "sourceId": "teacher-nomads-01",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-nomads-02.webp",
+      "bytes": 1103042,
+      "sha256": "18124bf6757945a50c519a7bd2b1ba03967b835feed28d345b883537a9cae24d",
+      "sourceId": "teacher-nomads-02",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-nomads-03.webp",
+      "bytes": 1169764,
+      "sha256": "93c79bcf01b3cf6dcee798aef7ca71ecdfe24d75fbaba94bd249d6a061b96051",
+      "sourceId": "teacher-nomads-03",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-nomads-04.webp",
+      "bytes": 944688,
+      "sha256": "26bd371ebc2ebdb7b6a03d3c20c974d05ece04532721325034a12df6fc3a1f61",
+      "sourceId": "teacher-nomads-04",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-nomads-05.webp",
+      "bytes": 1025150,
+      "sha256": "5b8c7aa79f00e89f285611924191b5e044b3aab54d7ad9371d04d9f0f9960eae",
+      "sourceId": "teacher-nomads-05",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-nomads-06.webp",
+      "bytes": 976368,
+      "sha256": "b2badfc1bfa11b3c1f8f4d686fa07ad11e6922f87645f69e7e2292f3fd3c7314",
+      "sourceId": "teacher-nomads-06",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-nomads-07.webp",
+      "bytes": 1071718,
+      "sha256": "68fa8c582788ee410c0a6876ebb31fa2f1d6894bf268e991a54dbd43ff21af37",
+      "sourceId": "teacher-nomads-07",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-nomads-08.webp",
+      "bytes": 1130698,
+      "sha256": "3064bfb7696a9c033b7b63fb9e936562f7cd641a7177fcc362e53d72e7c4fe8f",
+      "sourceId": "teacher-nomads-08",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-nomads-09.webp",
+      "bytes": 1139196,
+      "sha256": "500408188cb466b4fc4105663e6a1e8b3800d84a326e2fdfef8f63eb2baa7e3b",
+      "sourceId": "teacher-nomads-09",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-nomads-10.webp",
+      "bytes": 1086968,
+      "sha256": "dfef18580768768c564698a4a7d3434c4c7b365afb50fed49aa0d1c1d24f5518",
+      "sourceId": "teacher-nomads-10",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-nomads-11.webp",
+      "bytes": 1199508,
+      "sha256": "8520c4b8986e466a7ccb776df201c1734bbb767089acb103d2a9a89a314196ff",
+      "sourceId": "teacher-nomads-11",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-nomads-12.webp",
+      "bytes": 1066838,
+      "sha256": "c8726a790e9589cbb20d10e5e128000d47596f557c864e547b7555769be9272f",
+      "sourceId": "teacher-nomads-12",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-space-01.webp",
+      "bytes": 798212,
+      "sha256": "e61213e500e70c6b1e7697b9f9278166cacf3a13ea2284fbfbb4405efeb2be2a",
+      "sourceId": "teacher-space-01",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-space-02.webp",
+      "bytes": 819606,
+      "sha256": "8f83a7f0be90048ec908bc20d6b0ddf691dcd6bea644b34f601beffce806d0ac",
+      "sourceId": "teacher-space-02",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-space-03.webp",
+      "bytes": 932052,
+      "sha256": "268a2297873b86c473c79267c9355fb210fa51ae4129bce2bafa7f8c1056ebe5",
+      "sourceId": "teacher-space-03",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-space-04.webp",
+      "bytes": 775378,
+      "sha256": "65531c892c2db2cba3f63c0f46ed67dbd88a9357560453c72038828801ddf2ab",
+      "sourceId": "teacher-space-04",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-space-05.webp",
+      "bytes": 846450,
+      "sha256": "5f1737a0eaa885a530aac7fdaaa34921d9759497ce88aaff34bb619dc4414f7b",
+      "sourceId": "teacher-space-05",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-space-06.webp",
+      "bytes": 794234,
+      "sha256": "a1076166ca9f5e55832d4c180b966cacfe7691aea01e6baa62de1d7dfa07982e",
+      "sourceId": "teacher-space-06",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-space-07.webp",
+      "bytes": 870312,
+      "sha256": "94a610592d640ef78d0e6eb45acd82ad9751c98e30eb4eec4ceb416e47bb9117",
+      "sourceId": "teacher-space-07",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-space-08.webp",
+      "bytes": 779908,
+      "sha256": "9c8e6f35c731006ac915381db4c8fa68b45312c9f323c0ba46accd6ef1a0a4b5",
+      "sourceId": "teacher-space-08",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-space-09.webp",
+      "bytes": 829072,
+      "sha256": "18e3e6d7f9ca48d2fee864950ff5e68b05c4614dc7f3a864f5d4bef4eb3b7dcf",
+      "sourceId": "teacher-space-09",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-space-10.webp",
+      "bytes": 843320,
+      "sha256": "8192b9f6c5e916ae38d8626ffc4911c077879585c92e6776726f2b97ecc256a8",
+      "sourceId": "teacher-space-10",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-space-11.webp",
+      "bytes": 821640,
+      "sha256": "9d67bef0d0e4e1231894d88b7f50e93aa6b2dda1cb5ffb1ddd2b8c4d85e0fdb1",
+      "sourceId": "teacher-space-11",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-water-01.webp",
+      "bytes": 891280,
+      "sha256": "0e233b7a68263bdb3f1ebdb924a2c9b4e169597020b2e68c686ffd5f29e65782",
+      "sourceId": "teacher-water-01",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-water-02.webp",
+      "bytes": 863140,
+      "sha256": "b8bf92a08d154a1e677a0449dc73d56a907396056ab84ca4d05025909e2211bb",
+      "sourceId": "teacher-water-02",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-water-03.webp",
+      "bytes": 717572,
+      "sha256": "2a2261febeab84a5519d56756e91c6ff6328f6d8b719218a4e9d5e1cbf429001",
+      "sourceId": "teacher-water-03",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-water-04.webp",
+      "bytes": 774306,
+      "sha256": "2e7fa281414fd7d2c9858c05f4aaf97c86b534a88bb848d65357700486f9f942",
+      "sourceId": "teacher-water-04",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-water-05.webp",
+      "bytes": 753266,
+      "sha256": "9b2e322f874063aea6fcb82ad93a8828bffdac59d6c89873c80a8fa1d5ced387",
+      "sourceId": "teacher-water-05",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-water-06.webp",
+      "bytes": 774558,
+      "sha256": "574cad83f9f85ebd1ce5788837e7f5980944a24b9c96f5da930818c4717c9c69",
+      "sourceId": "teacher-water-06",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-water-07.webp",
+      "bytes": 795154,
+      "sha256": "3f575552f5b744012e008b97745dc111a3782c03b404ae31a52eaaf3ec453798",
+      "sourceId": "teacher-water-07",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-water-08.webp",
+      "bytes": 797258,
+      "sha256": "0087bad5f7ec25a7fba4de8fb4191ad1c88eef6b2ff27bd6216e36c660af0fe5",
+      "sourceId": "teacher-water-08",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-water-09.webp",
+      "bytes": 737724,
+      "sha256": "b0a173b2050ee5aa7d22f00aab4bbc18656cc5fe1042dfd2e87c62fb1627bc45",
+      "sourceId": "teacher-water-09",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-water-10.webp",
+      "bytes": 725876,
+      "sha256": "50c7a9f6192221c74ab1e3075f97693a8dd2a56cc9a3ae1b92c8c2f18a8744b8",
+      "sourceId": "teacher-water-10",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-water-11.webp",
+      "bytes": 671018,
+      "sha256": "78f36b40cac7799d836bb3f546cdd1fa6ad7b1ef21d9021cc5a47b8541a6b691",
+      "sourceId": "teacher-water-11",
+      "mime": "image/webp"
+    },
+    {
+      "path": "images/teacher-water-12.webp",
+      "bytes": 717860,
+      "sha256": "87c7bac76d40be1dbd0e25ad32b328f12c979a9ecda83061ed03f456de99a972",
+      "sourceId": "teacher-water-12",
+      "mime": "image/webp"
+    },
+    {
       "path": "images/unit-01.webp",
       "bytes": 278124,
       "sha256": "ed87e72bcb0a46643e40c0a674512acda5f827723d314becd5d9eec0efb95765",
@@ -3993,9 +4777,79 @@
     },
     {
       "path": "index.html",
-      "bytes": 395799,
-      "sha256": "ac1cd791e47eb9bf38fc0cb386b4cc0e2887a9c2176bcc60a56c48715d14f588",
+      "bytes": 424728,
+      "sha256": "d60d04f11b64c550872c484a83e61870c55345a1d79762ee6c0c82691839a0a0",
       "mime": "text/html; charset=utf-8"
+    },
+    {
+      "path": "presentations/computer.pptx",
+      "bytes": 13291829,
+      "sha256": "a3b1d288b518f7983a10809668c06e888cdc1ec17d59e7853d84344e0575be04",
+      "sourceId": "computer",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation"
+    },
+    {
+      "path": "presentations/etiquette.pptx",
+      "bytes": 18428602,
+      "sha256": "1eebf8974db00c2a5a235a6351117bb7622df755e1a9d96a9266d295336a5b23",
+      "sourceId": "etiquette",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation"
+    },
+    {
+      "path": "presentations/health.pptx",
+      "bytes": 11848797,
+      "sha256": "d7623dc13331fe554bfd654573e24fe1209140523a18ecd2420b449f565cf27b",
+      "sourceId": "health",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation"
+    },
+    {
+      "path": "presentations/hospitality.pptx",
+      "bytes": 16519714,
+      "sha256": "81519fb1a1d727655bf35327485b2d7453cb94974dceee84831aa469725bf8bd",
+      "sourceId": "hospitality",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation"
+    },
+    {
+      "path": "presentations/kazakhstan.pptx",
+      "bytes": 14192292,
+      "sha256": "1243b48302b6a072264d996d22710ba934fb722703bc0d911ef5153a8c86d59d",
+      "sourceId": "kazakhstan",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation"
+    },
+    {
+      "path": "presentations/libraries.pptx",
+      "bytes": 14160001,
+      "sha256": "edeaa533a72aa77f3e09642aebde23b1a3d45b8181c043cadec356e4e2b9dc5a",
+      "sourceId": "libraries",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation"
+    },
+    {
+      "path": "presentations/nature.pptx",
+      "bytes": 16897073,
+      "sha256": "bf093e740900a3c84ac7d2b03c44fb01fedb39a273a2e54836c8327066b0bd3b",
+      "sourceId": "nature",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation"
+    },
+    {
+      "path": "presentations/nomads.pptx",
+      "bytes": 21136228,
+      "sha256": "a6acfb85c93d401aad09426c7a6bbd3c3dcc91d5dbd58a60588bfb6c30439738",
+      "sourceId": "nomads",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation"
+    },
+    {
+      "path": "presentations/space.pptx",
+      "bytes": 15080187,
+      "sha256": "c9e22708188b3a2f29404fc805f4e313d11789dcd2647d446cef751753907609",
+      "sourceId": "space",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation"
+    },
+    {
+      "path": "presentations/water.pptx",
+      "bytes": 15154718,
+      "sha256": "5837d76edcdf7a654941a9ebdc6852e6b42fc6f8a612f768cbb663775bf5c869",
+      "sourceId": "water",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation"
     }
   ]
 }
